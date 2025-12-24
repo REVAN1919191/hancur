@@ -1,0 +1,54 @@
+{
+  "name": "csmic-tuls",
+  "version": "v0.x.9",
+  "description": "(CNC)Cosmic-Ddos",
+  "main": "index.js",
+  "author": "dilzx",
+  "license": "MIT",
+  "scripts": {
+    "start": "node IX0183728382728IX.js"
+  },
+  "keywords": [],
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.20",
+    "axios": "^1.12.2",
+    "chalk": "^5.6.2",
+    "colors": "^1.4.0",
+    "fastify": "^5.6.1",
+    "geoip-lite": "^1.4.10",
+    "gradient-string": "^3.0.0",
+    "hpack": "^1.0.0",
+    "http-proxy": "^1.18.1",
+    "http2-wrapper": "^2.2.1",
+    "latency": "^1.0.0",
+    "mineflayer": "^4.33.0",
+    "minimist": "^1.2.8",
+    "moment-timezone": "^0.6.0",
+    "node-fetch": "^3.3.2",
+    "node-fetch-commonjs": "^3.3.2",
+    "ping": "^0.4.4",
+    "pino": "^10.0.0",
+    "portscanner": "^2.2.0",
+    "proxy-agent": "^6.5.0",
+    "randomstring": "^1.3.1",
+    "raw-socket": "^1.8.1",
+    "request-promise": "^4.2.6",
+    "socket.io": "^4.8.1",
+    "socks": "^2.8.7",
+    "ssh2": "^1.17.0",
+    "timezone-support": "^3.1.0",
+    "user-agents": "^1.1.667",
+    "whois-json": "^2.1.0",
+    "bytenode": "^1.5.7",
+    "resemblejs": "^5.0.0",
+    "cloudscraper": "^4.6.0",
+    "undici": "^7.16.0",
+    "http-proxy-agent": "^7.0.2"
+  },
+  "directories": {
+    "lib": "lib"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
